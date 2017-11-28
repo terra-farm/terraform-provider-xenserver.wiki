@@ -4,7 +4,7 @@ The provider needs to be configured with the proper credentials before it can be
 
 1. [Installation](Installation)
 1. Data Sources
-   1. [xenserver_pif](xenserver_pif)
+   1. [xenserver_pifs](xenserver_pifs)
 1. Resources
    1. [xenserver_network](xenserver_network)
    1. [xenserver_sr](xenserver_sr)
