@@ -3,6 +3,16 @@ XenServer.
 The provider needs to be configured with the proper credentials before it can be used.
 
 1. [Installation](Installation)
+1. Data Sources
+   1. [xenserver_pif](xenserver_pif)
+1. Resources
+   1. [xenserver_network](xenserver_network)
+   1. [xenserver_sr](xenserver_sr)
+   1. [xenserver_vbd](xenserver_vbd)
+   1. [xenserver_vdi](xenserver_vdi)
+   1. [xenserver_vif](xenserver_vif)
+   1. [xenserver_vlan](xenserver_vlan)
+   1. [xenserver_vm](xenserver_vm)
 
 ## Example Usage
 
