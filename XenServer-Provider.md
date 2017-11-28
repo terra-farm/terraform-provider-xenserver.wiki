@@ -2,7 +2,7 @@ The XenServer provider is used to interact with the resources supported by
 XenServer.
 The provider needs to be configured with the proper credentials before it can be used.
 
-1. [Installation](installation.md)
+1. [Installation](Installation)
 
 ## Example Usage
 
