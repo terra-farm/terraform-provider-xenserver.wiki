@@ -1,3 +1,7 @@
+The XenServer provider is used to interact with the resources supported by
+XenServer.
+The provider needs to be configured with the proper credentials before it can be used.
+
 # Installation
 
 Build or download a binary for the Xenserver provider. In your home folder, create `~/.terraformrc`
@@ -10,14 +14,6 @@ providers {
 ```
 
 You should now be able to use the provider in your Terraform code.
-
-# XenServer Provider
-
-The XenServer provider is used to interact with the resources supported by
-XenServer.
-The provider needs to be configured with the proper credentials before it can be used.
-
-Use the navigation to the left to read about the available resources.
 
 ## Example Usage
 
