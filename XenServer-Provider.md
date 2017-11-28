@@ -2,18 +2,7 @@ The XenServer provider is used to interact with the resources supported by
 XenServer.
 The provider needs to be configured with the proper credentials before it can be used.
 
-# Installation
-
-Build or download a binary for the Xenserver provider. In your home folder, create `~/.terraformrc`
-with contents:
-
-```hcl
-providers {
-  xenserver = "<full path here>/terraform-provider-xenserver"
-}
-```
-
-You should now be able to use the provider in your Terraform code.
+1. [Installation](installation.md)
 
 ## Example Usage
 
